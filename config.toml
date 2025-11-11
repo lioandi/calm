@@ -1,0 +1,67 @@
+baseURL = "https://lioandi.github.io"
+languageCode = "zh-cn"
+title = "lioandi' blog"
+theme = "github-style"
+pygmentsCodeFences = true
+pygmentsUseClasses = true
+
+[params]
+  author = "lioandi"
+  description = "Who isn’t lost?"
+  github = "lioandi"
+  # facebook = "lioandi"
+  # twitter = "lioandi"
+  # linkedin = "lioandi"
+  # instagram = "lioandi"
+  # tumblr = "lioandi"
+  email = "f2432513658@qq.com"
+  url = "https://lioandi.com"
+  keywords = "blog, google analytics"
+  rss = true
+  lastmod = true
+  userStatusEmoji = "😀"
+  favicon = "/images/github.png"
+  avatar = "/images/avatar.png"
+  headerIcon = "/images/GitHub-Mark-Light-32px.png"
+  location = "China"
+  enableGitalk = true
+  custom_css = ["css/custom.css"]
+  custom_js = ["js/custom.js"]
+  enableSearch = true
+
+  [params.gitalk]
+    clientID = "Your client ID"
+    clientSecret = "Your client secret"
+    repo = "repo"
+    owner = "lioandi"
+    admin = "lioandi"
+    id = "location.pathname"
+    labels = "gitalk"
+    perPage = 15
+    pagerDirection = "last"
+    createIssueManually = true
+    distractionFreeMode = false
+
+  [[params.links]]
+    title = "我的 GitHub"
+    href = "https://github.com/lioandi"
+  [[params.links]]
+    title = "Link2"
+    href = "https://localhost:1313/"
+    icon = "https://localhost:1313.com/images/avatar.png"
+
+[services]
+  [services.googleAnalytics]
+    ID = "UA-123456-789"
+
+[outputs]
+  home = ["html", "json"]
+
+[outputFormats.json]
+  mediaType = "application/json"
+  baseName = "index"
+  isPlainText = false
+lastmod = true
+
+[frontmatter]
+  lastmod = ["lastmod", ":fileModTime", ":default"]
