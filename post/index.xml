@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on lioandi&#39; blog</title>
+    <link>https://lioandi.github.io/post/</link>
+    <description>Recent content in Posts on lioandi&#39; blog</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 11 Nov 2025 21:26:41 +0800</lastBuildDate>
+    <atom:link href="https://lioandi.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>calm</title>
+      <link>https://lioandi.github.io/post/clam/</link>
+      <pubDate>Mon, 03 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://lioandi.github.io/post/clam/</guid>
+      <description>平静</description>
+    </item>
+    <item>
+      <title>who isnt lost?</title>
+      <link>https://lioandi.github.io/post/who-isnt-lost/</link>
+      <pubDate>Sun, 02 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://lioandi.github.io/post/who-isnt-lost/</guid>
+      <description>谁不迷茫</description>
+    </item>
+  </channel>
+</rss>
