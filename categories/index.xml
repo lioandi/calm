@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories on lioandi&#39; blog</title>
-    <link>https://lioandi.github.io/categories/</link>
+    <link>http://localhost:1313/calm/categories/</link>
     <description>Recent content in Categories on lioandi&#39; blog</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <atom:link href="https://lioandi.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/calm/categories/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
